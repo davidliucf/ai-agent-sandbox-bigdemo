@@ -7,7 +7,7 @@ interface Env {
   Sandbox: DurableObjectNamespace<Sandbox>;
   ASSETS: Fetcher;
   AI: Ai;
-  AI_GATEWAY_ID?: string; // Optional: AI Gateway name (e.g., 'ai-agent-sandbox-gateway')
+  AI_GATEWAY_ID?: string;
 }
 
 const MODEL = '@cf/openai/gpt-oss-120b';
