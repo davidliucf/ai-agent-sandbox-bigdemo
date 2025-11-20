@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.turbo/
+
+# Wrangler
+.wrangler/
+worker-configuration.d.ts
+
+# Environment variables (contains secrets)
+.dev.vars
+
+# OS files
+.DS_Store
